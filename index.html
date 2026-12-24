@@ -11,6 +11,7 @@ section:not([hidden]){display:grid;grid-template-columns:55% 45%;align-items:cen
 <footer><span>© Mile Studio 2026</span><span>Branding / Web / Kampagnen</span></footer>
 <script>
 const buttons=document.querySelectorAll('button'), sound=new Audio();
+sound.loop=true;
 sound.preload='none'; sound.src='sound.mp3';
 buttons.forEach((btn,i)=>btn.onclick=()=>{
 if(btn.getAttribute('aria-pressed')==='true')return;
